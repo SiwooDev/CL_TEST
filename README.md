@@ -25,6 +25,7 @@ node dist/index.js <숫자> <연산자> <숫자>
 | `-` | 빼기 |
 | `x` 또는 `*` | 곱하기 |
 | `/` | 나누기 |
+| `^` | 거듭제곱 |
 
 예시:
 
@@ -32,6 +33,7 @@ node dist/index.js <숫자> <연산자> <숫자>
 node dist/index.js 3 + 4     # 7
 node dist/index.js 6 x 7     # 42
 node dist/index.js 9 / 3     # 3
+node dist/index.js 2 ^ 10    # 1024
 ```
 
 `npm link`로 연결하면 `calc 3 + 4`처럼 `calc` 명령으로도 실행할 수 있습니다.
@@ -40,6 +42,7 @@ node dist/index.js 9 / 3     # 3
 
 - 곱셈은 `x`를 쓰는 것이 안전합니다. 셸에 따라 `*`가 파일 이름 패턴으로 해석될 수 있습니다.
 - Git Bash에서는 `/`가 경로로 바뀌어 나누기가 제대로 동작하지 않습니다. 나누기는 PowerShell이나 cmd에서 실행하세요.
+- cmd에서는 `^`가 이스케이프 문자라서 그대로 쓰면 사라집니다. cmd에서는 `"^"`처럼 따옴표로 감싸세요.
 
 ### 오류 처리
 

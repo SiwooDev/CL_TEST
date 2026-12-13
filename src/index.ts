@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 import { calculate } from './calculator';
 
-const USAGE = '사용법: calc <숫자> <연산자 + - x * /> <숫자>\n예: calc 3 + 4';
+const USAGE = '사용법: calc <숫자> <연산자 + - x * / ^> <숫자>\n예: calc 3 + 4';
 
 function parseNumber(value: string): number {
   const n = Number(value);
